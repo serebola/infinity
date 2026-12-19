@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Infinity</title>
+<meta name="claude:search" content="Página de presentación de Infinity, una app gratuita para PC que muestra el teléfono Android o iPhone en la pantalla y permite jugar con teclado y ratón. Explica sus funciones, cómo empezar, los requisitos, cómo descargarla de forma segura y un pack de pago de comandos para Android. Diseño oscuro con neón violeta y cian, estilo landing de app de gaming.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07060f;--bg2:#0e0c1c;--card:#141127;--line:#262140;--ink:#f1efff;--mute:#a7a2c4;--vio:#c24dff;--ind:#7b6bff;--cy:#29dcff;--gold:#f5b700;--org:#ff7a00}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.05}
+h1,h2{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.01em}
+h1{font-size:clamp(40px,6vw,68px)}
+h2{font-size:clamp(32px,4vw,48px)}
+h3{font-size:18px;font-weight:700}
+p{margin:0}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:1px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+.pri{background:var(--cy);color:#04101a}
+.sec{border-color:var(--line);background:var(--card)}
+.gold{background:linear-gradient(90deg,var(--gold),var(--org));color:#1a0d00}
+.note{font-size:13px;color:var(--mute)}
+
+nav{position:sticky;top:0;z-index:5;background:rgba(7,6,15,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;min-height:64px;padding-inline:max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.14em;font-size:15px}
+.brand img{width:46px}
+.brand span{color:var(--cy)}
+nav .links{display:flex;gap:22px;margin-left:auto;font-size:15px;color:var(--mute)}
+nav .links a{text-decoration:none}
+nav .links a:hover{color:var(--ink)}
+@media(max-width:760px){nav .links{display:none}nav .btn{margin-left:auto}}
+
+.hero{background:radial-gradient(60% 70% at 85% 30%,rgba(41,220,255,.16),transparent 70%),radial-gradient(50% 60% at 15% 20%,rgba(194,77,255,.18),transparent 70%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);margin:20px 0 28px;max-width:34em}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.free{display:inline-block;margin-bottom:18px;padding:4px 12px;border:1px solid var(--gold);color:var(--gold);border-radius:999px;font-size:13px;font-weight:700}
+.shot{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 6px rgba(123,107,255,.08)}
+.by{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:14px;color:var(--mute)}
+.by b{color:var(--gold)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.feats{background:var(--bg2)}
+.head{max-width:44em;margin-bottom:40px}
+.head p{color:var(--mute);margin-top:14px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.f svg{width:34px;height:34px;margin-bottom:14px}
+.f p{color:var(--mute);font-size:15px;margin-top:8px}
+.f.new{border-color:rgba(41,220,255,.5)}
+.tag{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;background:rgba(41,220,255,.15);color:var(--cy);font-size:12px;font-weight:700;vertical-align:2px}
+
+.split .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center}
+@media(max-width:860px){.split .wrap{grid-template-columns:minmax(0,1fr)}}
+.split p{color:var(--mute);margin-top:14px;font-size:17px}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;counter-reset:s}
+.st{position:relative;padding:22px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.st::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ind);font-weight:800;margin-bottom:14px}
+.st p{color:var(--mute);font-size:15px;margin-top:6px}
+
+.pack{background:radial-gradient(70% 90% at 50% 0%,rgba(245,183,0,.12),transparent 70%),var(--bg2)}
+.pk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,48px);align-items:start}
+@media(max-width:860px){.pk{grid-template-columns:minmax(0,1fr)}}
+.price{font-family:Anton,Impact,sans-serif;font-size:72px;line-height:1;color:var(--gold);margin:18px 0 6px}
+.price small{font-family:Inter,sans-serif;font-size:16px;color:var(--mute);font-weight:500}
+.pk ul{margin:18px 0 26px;padding:0;list-style:none;display:grid;gap:10px}
+.pk li{display:flex;gap:10px;color:var(--ink)}
+.pk li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--gold);mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M8 13.6 4.4 10l-1.4 1.4L8 16.4l9-9L15.6 6z'/%3E%3C/svg%3E") center/contain no-repeat}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.panel header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);font-weight:700}
+.panel header span{color:var(--gold);font-size:13px;border:1px solid var(--gold);border-radius:999px;padding:2px 10px}
+.cmd{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.cmd:last-of-type{border-bottom:0}
+.cmd i{flex:none;width:34px;height:34px;border-radius:10px;background:rgba(123,107,255,.18);display:grid;place-items:center;font-style:normal;color:var(--cy);font-weight:800}
+.cmd b{flex:1;font-weight:600}
+.cmd em{font-style:normal;font-size:13px;font-weight:700;padding:6px 12px;border-radius:8px;background:var(--cy);color:#04101a}
+.cmd em.ok{background:transparent;color:#3ee08f;border:1px solid #3ee08f}
+.panel footer{display:flex;justify-content:flex-end;padding:14px 20px;background:rgba(255,255,255,.02)}
+.panel footer span{font-size:13px;font-weight:700;padding:8px 14px;border-radius:8px;border:1px solid var(--line);color:var(--mute)}
+
+.req .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.req h3{margin-bottom:12px;font-size:20px}
+.req ul{margin:0;padding-left:20px;color:var(--mute)}
+.req li{margin:6px 0}
+
+.faq{background:var(--bg2)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px;margin-bottom:12px;max-width:860px}
+summary{cursor:pointer;font-weight:600;min-height:52px;display:flex;align-items:center}
+summary:focus-visible{outline:3px solid var(--cy);outline-offset:2px;border-radius:8px}
+details p{color:var(--mute);padding-bottom:16px}
+
+.cta{text-align:center;background:radial-gradient(50% 80% at 50% 100%,rgba(41,220,255,.14),transparent 70%),var(--bg)}
+.cta img{width:180px;margin:0 auto 18px}
+.cta p{color:var(--mute);margin:14px auto 28px;max-width:36em;font-size:17px}
+.cta .row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+
+.safe{max-width:720px;margin:28px auto 0;text-align:left;background:var(--card);border:1px solid rgba(41,220,255,.45);border-radius:16px;padding:20px 22px}
+.safe h3{font-size:18px;margin-bottom:10px;color:var(--cy)}
+.safe ul{margin:0;padding-left:20px;color:var(--mute);font-size:15px}
+.safe li{margin:6px 0}
+.safe b{color:var(--ink)}
+footer.site{border-top:1px solid var(--line);padding:28px max(5vw,16px);color:var(--mute);font-size:14px}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#inicio"><img src="logo.svg" alt=""> INFI<span>NITY</span></a>
+  <div class="links"><a href="#funciones">Funciones</a><a href="#empezar">Cómo empezar</a><a href="#pack">Pack de comandos</a><a href="#preguntas">Preguntas</a></div>
+  <a class="btn pri" href="#descargar">Descargar</a>
+</div></nav>
+
+<section class="band hero" id="inicio"><div class="wrap">
+  <div>
+    <span class="free">Gratis para Windows</span>
+    <h1>Juega en tu celular con teclado y ratón</h1>
+    <p class="lead">Infinity muestra tu Android o iPhone en la pantalla del PC y convierte las teclas y el ratón en toques. Pones los botones encima del juego una vez y juegas como en PC, con la cámara suave y precisa.</p>
+    <div class="row">
+      <a class="btn pri" href="#descargar">Descargar Infinity</a>
+      <a class="btn sec" href="#funciones">Ver funciones</a>
+    </div>
+    <div class="by">Creado por <b>@sereqbola</b> · <a href="https://www.tiktok.com/@sereqbola" rel="noopener noreferrer">TikTok</a></div>
+  </div>
+  <div class="shot"><img src="juego.jpg" alt="Editor de Infinity con los botones de teclado y ratón colocados sobre la pantalla del teléfono" width="1064" height="761"></div>
+</div></section>
+
+<section class="band feats" id="funciones"><div class="wrap">
+  <div class="head">
+    <h2>Todo lo que necesitas para jugar en PC</h2>
+    <p>Pensado para shooters como Free Fire MAX, pero sirve para cualquier juego táctil.</p>
+  </div>
+  <div class="grid" id="feats"></div>
+</div></section>
+
+<section class="band split"><div class="wrap">
+  <div class="shot"><img src="inicio.jpg" alt="Pantalla de inicio de Infinity: eliges Android o iPhone y ves el estado del teléfono conectado" width="1064" height="761"></div>
+  <div>
+    <h2>Conecta por USB y listo</h2>
+    <p>Infinity te guía paso a paso: Android con depuración USB o iPhone con Modo de desarrollador. Ves el modelo, el sistema y el estado de la conexión antes de empezar a jugar.</p>
+    <p>Tus ajustes y perfiles se guardan solo en tu PC.</p>
+  </div>
+</div></section>
+
+<section class="band" id="empezar"><div class="wrap">
+  <div class="head"><h2>Cómo empezar</h2></div>
+  <div class="steps">
+    <div class="st"><h3>Descarga e instala</h3><p>Ejecuta el instalador de Infinity para Windows.</p></div>
+    <div class="st"><h3>Desbloquéala gratis</h3><p>La primera vez, sigue a @sereqbola en TikTok. Solo se hace una vez en cada PC.</p></div>
+    <div class="st"><h3>Conecta tu teléfono</h3><p>Con el cable USB. La app te dice qué activar en tu Android o iPhone.</p></div>
+    <div class="st"><h3>Coloca tus botones</h3><p>Arrastra los botones encima del juego, asígnales teclas y pulsa Jugar en PC.</p></div>
+  </div>
+</div></section>
+
+<section class="band pack" id="pack"><div class="wrap pk">
+  <div>
+    <h2>Pack de comandos para Android</h2>
+    <p class="note" style="margin-top:12px;font-size:16px">Ajustes para tu celular que Infinity aplica por ti, sin instalar otras apps.</p>
+    <div class="price">$5 <small>pago único</small></div>
+    <ul>
+      <li>6 comandos preparados por @sereqbola</li>
+      <li>Se instalan con un clic desde los ajustes de Infinity</li>
+      <li>Botón para restablecer y dejar el celular como estaba</li>
+      <li>Se desbloquea al momento con tu código de compra (un solo uso, ligado a tu PC)</li>
+    </ul>
+    <a class="btn gold" href="https://arisbee.gumroad.com/l/infinity-pack" id="comprar" rel="noopener noreferrer">Comprar el pack · $5</a>
+    <p class="note" style="margin-top:12px">Solo para Android conectado por USB. En iPhone no está disponible.</p>
+  </div>
+  <div class="panel" aria-label="Vista del pack dentro de Infinity">
+    <header>Pack de comandos <span>Desbloqueado</span></header>
+    <div id="cmds"></div>
+    <footer><span>Restablecer todos</span></footer>
+  </div>
+</div></section>
+
+<section class="band req"><div class="wrap">
+  <div><h3>Necesitas</h3><ul><li>PC con Windows 10 u 11 (64 bits)</li><li>Cable USB de datos</li><li>Android con depuración USB, o iPhone con Modo de desarrollador</li></ul></div>
+  <div><h3>En iPhone</h3><ul><li><b>En pruebas:</b> puede fallar en algunos iPhone</li><li>Instala en el PC «Dispositivos Apple» desde Microsoft Store, o iTunes</li><li>iOS 27 o posterior: no hay que instalar nada en el iPhone</li><li>iOS 26 o anterior: necesita WebDriverAgent instalado en el iPhone (la app trae la guía)</li></ul></div>
+  <div><h3>Código abierto incluido</h3><ul><li>scrcpy (Apache 2.0) para Android</li><li>pymobiledevice3 (GPL 3.0), Python (PSF), go-ios (MIT) y WebDriverAgent (BSD) para iPhone</li><li>Electron (MIT)</li></ul></div>
+</div></section>
+
+<section class="band faq" id="preguntas"><div class="wrap">
+  <div class="head"><h2>Preguntas frecuentes</h2></div>
+  <div id="faq"></div>
+</div></section>
+
+<section class="band cta" id="descargar"><div class="wrap">
+  <img src="logo.svg" alt="Logo de Infinity">
+  <h2>Descarga Infinity</h2>
+  <p>Gratis para Windows. Desbloquéala siguiendo a @sereqbola en TikTok.</p>
+  <div class="row">
+    <a class="btn pri" href="https://github.com/serebola/infinity/releases/latest/download/Infinity-Setup-x64.exe" rel="noopener noreferrer">Descargar para Windows</a>
+    <a class="btn sec" href="https://www.tiktok.com/@sereqbola" rel="noopener noreferrer">Seguir en TikTok</a>
+  </div>
+  <p class="note">Infinity-Setup-x64.exe · versión 1.1.0 (beta) · 153 MB · desde GitHub</p>
+  <p class="note">Desde la versión 1.1.0, Infinity te avisa cuando hay una versión nueva y se actualiza con un clic. Si Windows muestra «Windows protegió tu PC», pulsa «Más información» y luego «Ejecutar de todas formas», <b>solo si lo descargaste con el botón de esta página</b>.</p>
+  <div class="safe">
+    <h3>Descarga segura</h3>
+    <ul>
+      <li>Descarga Infinity <b>solo con el botón de esta página</b> o desde el perfil oficial de TikTok <b>@sereqbola</b>.</li>
+      <li>No abras copias que te pasen por WhatsApp, Discord, Telegram u otras webs: pueden estar modificadas.</li>
+      <li>Infinity es gratis. Nadie te va a pedir pagar por la app, ni tu contraseña, ni tu cuenta de Free Fire. El único pago es el pack opcional, en Gumroad.</li>
+      <li>Infinity nunca pide permisos de administrador al abrirse, ni desactivar el antivirus.</li>
+    </ul>
+  </div>
+</div></section>
+
+<footer class="site"><div class="wrap">
+  <span>© Infinity · creado por @sereqbola</span>
+  <span>Tus ajustes y perfiles se guardan solo en tu PC.</span>
+</div></footer>
+
+<script>
+{
+  const ic = d => `<svg viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#c24dff"/><stop offset="1" stop-color="#29dcff"/></linearGradient></defs>${d}</svg>`;
+  const feats = [
+    ['Espejo de pantalla', 'Ves tu Android o iPhone en el PC por USB, con poco retraso.', '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>'],
+    ['Teclado y ratón', 'Cada tecla o clic toca un punto del juego. Varias a la vez, sin conflictos.', '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>'],
+    ['Cámara con el ratón', 'Sensibilidad constante en los ejes X e Y, como en un juego de PC.', '<circle cx="12" cy="12" r="8"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>'],
+    ['Prueba de giro', 'Mide cómo gira tu juego a cinco velocidades y compensa su aceleración.', '<path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/>'],
+    ['Menú radial', 'Mantén la tecla, mueve el ratón a la opción y suelta. Como en Panda Mouse.', '<circle cx="12" cy="12" r="8.5" stroke-dasharray="6 3"/><circle cx="12" cy="12" r="3"/>'],
+    ['Multiplicar toques', 'Toques muy rápidos mientras mantienes la tecla, una cantidad fija o pulsar para iniciar y detener. Desde 2 ms.', '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>', 1],
+    ['Actualizaciones con un clic', 'Infinity te avisa cuando hay una versión nueva y se actualiza sola.', '<path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 19h16"/>', 1],
+    ['Joystick y deslizar', 'WASD para moverte y gestos de deslizar.', '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/>'],
+    ['Disparo y mira', 'Disparo con ráfaga, mira con zona libre y vista libre.', '<circle cx="12" cy="12" r="7"/><path d="M12 9v6M9 12h6"/>'],
+    ['Macros', 'Secuencias de toques en una sola tecla.', '<path d="M4 6h16M4 12h10M4 18h6"/><path d="m16 15 4 3-4 3z"/>'],
+    ['Editor visual', 'Arrastra botones, cambia teclas y guarda perfiles por juego.', '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13 7 4 4"/>'],
+  ];
+  document.getElementById('feats').innerHTML = feats.map(([t, p, d, n]) => `<div class="f${n ? ' new' : ''}">${ic(d)}<h3>${t}${n ? '<span class="tag">Nuevo</span>' : ''}</h3><p>${p}</p></div>`).join('');
+
+  const cmds = ['Game Driver', 'Touch Boost', 'Animaciones OFF', 'Perf Mode', 'Clear Logcat', 'FF Precision Boost'];
+  document.getElementById('cmds').innerHTML = cmds.map((c, i) => `<div class="cmd"><i>${i + 1}</i><b>${c}</b><em class="${i < 2 ? 'ok' : ''}">${i < 2 ? 'Instalado' : 'Instalar'}</em></div>`).join('');
+
+  const faq = [
+    ['¿Infinity es gratis?', 'Sí. Solo tienes que seguir a @sereqbola en TikTok la primera vez para desbloquearla. El pack de comandos es opcional y cuesta $5.'],
+    ['¿Funciona con Free Fire MAX?', 'Sí, está pensada para shooters como Free Fire MAX, pero funciona con cualquier juego táctil.'],
+    ['¿Necesito root o jailbreak?', 'No. En Android basta con la depuración USB; en iPhone, el Modo de desarrollador y, si tienes iOS 26 o anterior, también WebDriverAgent. La conexión con iPhone está en pruebas.'],
+    ['¿Cómo recibo el pack de comandos?', 'Al pagar recibes un código por correo. Lo pones en los ajustes de Infinity y el pack se desbloquea al momento.'],
+    ['¿Los comandos se pueden quitar?', 'Sí. Cada comando instalado tiene el botón Restablecer, que deja el celular como estaba.'],
+    ['¿Dónde se guardan mis datos?', 'Tus ajustes, perfiles y el desbloqueo se guardan solo en tu PC. Infinity no sube nada a internet.'],
+  ];
+  document.getElementById('faq').innerHTML = faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
